@@ -3,7 +3,7 @@ import eslint from '@eslint/js';
 import prettier from 'eslint-config-prettier';
 import { createTypeScriptImportResolver } from 'eslint-import-resolver-typescript';
 import { createNodeResolver, flatConfigs as importConfigs } from 'eslint-plugin-import-x';
-import jsxA11yPlugin from 'eslint-plugin-jsx-a11y';
+import jsxA11yX from 'eslint-plugin-jsx-a11y-x';
 import hooksPlugin from 'eslint-plugin-react-hooks';
 import { configs as ymlConfigs } from 'eslint-plugin-yml';
 import { defineConfig } from 'eslint/config';
@@ -16,6 +16,7 @@ export default defineConfig([
   tsConfigs.strictTypeChecked,
   tsConfigs.stylisticTypeChecked,
   eslintReact.configs['strict-typescript'],
+  jsxA11yX.configs.strict,
   importConfigs.recommended,
   importConfigs.typescript,
   {
@@ -31,7 +32,6 @@ export default defineConfig([
       sourceType: 'module',
     },
     plugins: {
-      'jsx-a11y': jsxA11yPlugin,
       'react-hooks': hooksPlugin,
     },
     rules: {
