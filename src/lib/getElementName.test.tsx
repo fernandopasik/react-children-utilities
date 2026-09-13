@@ -23,6 +23,7 @@ describe('getElementName', () => {
   });
 
   it('of a class component', () => {
+    // eslint-disable-next-line @eslint-react/no-class-component
     class Example extends Component {
       // eslint-disable-next-line class-methods-use-this
       public override render(): ReactElement {

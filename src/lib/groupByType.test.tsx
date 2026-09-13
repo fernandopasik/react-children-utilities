@@ -95,6 +95,7 @@ describe('groupByType', () => {
   it('can group react elements by component class', () => {
     let elements: Record<string, ReactNode[]> = {};
 
+    // eslint-disable-next-line @eslint-react/no-class-component
     class Example extends Component<{ children: ReactNode }> {
       public override render(): ReactElement {
         const { children } = this.props;

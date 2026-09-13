@@ -56,6 +56,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
+    "@eslint-react/eslint-plugin": "^5.30.8",
     "@eslint/js": "^9.39.5",
     "@rollup/plugin-terser": "^1.1.0",
     "@size-limit/file": "^14.3.0",
@@ -73,7 +74,6 @@
     "eslint-plugin-import-x": "^4.19.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-prettier": "^5.5.7",
-    "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-yml": "^3.10.1",
     "flow-bin": "^0.346.0",

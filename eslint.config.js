@@ -1,9 +1,9 @@
+import eslintReact from '@eslint-react/eslint-plugin';
 import eslint from '@eslint/js';
 import prettier from 'eslint-config-prettier';
 import { createTypeScriptImportResolver } from 'eslint-import-resolver-typescript';
 import { createNodeResolver, flatConfigs as importConfigs } from 'eslint-plugin-import-x';
 import jsxA11yPlugin from 'eslint-plugin-jsx-a11y';
-import reactPlugin from 'eslint-plugin-react';
 import hooksPlugin from 'eslint-plugin-react-hooks';
 import { configs as ymlConfigs } from 'eslint-plugin-yml';
 import { defineConfig } from 'eslint/config';
@@ -15,8 +15,7 @@ export default defineConfig([
   eslint.configs.all,
   tsConfigs.strictTypeChecked,
   tsConfigs.stylisticTypeChecked,
-  reactPlugin.configs.flat.recommended,
-  reactPlugin.configs.flat['jsx-runtime'],
+  eslintReact.configs['strict-typescript'],
   importConfigs.recommended,
   importConfigs.typescript,
   {
@@ -37,6 +36,9 @@ export default defineConfig([
     },
     rules: {
       ...hooksPlugin.configs.recommended.rules,
+      '@eslint-react/no-children-for-each': 'off',
+      '@eslint-react/no-children-to-array': 'off',
+      '@eslint-react/no-clone-element': 'off',
       'init-declarations': 'off',
       'max-lines': ['error', { max: 130, skipBlankLines: true, skipComments: true }],
       'max-lines-per-function': ['error', { max: 24, skipBlankLines: true, skipComments: true }],
