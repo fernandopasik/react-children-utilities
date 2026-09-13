@@ -7,7 +7,7 @@ import React, { isValidElement, type FC, type PropsWithChildren, type ReactNode 
 import deepFind from './deepFind.ts';
 
 describe('deepFind', () => {
-  const DeepFound: FC<PropsWithChildren> = ({ children = [] }) => (
+  const DeepFound: FC<PropsWithChildren> = ({ children }) => (
     <div>
       {deepFind(children, (child: ReactNode) => isValidElement(child) && child.type === 'i')}
     </div>
