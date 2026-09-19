@@ -68,6 +68,8 @@ jobs:
       - name: Upload Report to Codecov
         uses: codecov/codecov-action@v6
         if: always()
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
 
   build:
     name: Build
