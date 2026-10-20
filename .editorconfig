@@ -15,6 +15,3 @@ trim_trailing_whitespace = true
 
 [*.html]
 indent_style = tab
-
-[*.md]
-trim_trailing_whitespace = false
