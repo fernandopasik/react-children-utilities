@@ -1,24 +1,31 @@
 # Contributing
 
-## Reporting Bugs or suggesting features
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md) when taking part in this project. To report
+a security vulnerability, follow the [security policy](SECURITY.md) instead of opening an issue.
 
-Ensure the bug or feature has not been reported before searching by [searching](https://github.com/fernandopasik/react-children-utilities/issues) first. If no similar issue is found please submit a [new](https://github.com/fernandopasik/react-children-utilities/issues/new/choose) one.
+## Reporting bugs or suggesting features
+
+Ensure the bug or feature has not been reported by [searching](https://github.com/fernandopasik/react-children-utilities/issues) first. If no similar
+issue is found please submit a [new issue](https://github.com/fernandopasik/react-children-utilities/issues/new/choose).
 
 ## Submitting changes
 
-1. Fork the project
-2. Create a new branch
-3. Commit your proposed changes
-4. Consider adding test cases for any new functionality
+Every pull request needs an issue, so the change can be discussed before any work starts.
+
+1. Open an issue, or find an existing one, and discuss the change there
+2. Fork the project
+3. Create a new branch
+4. Commit your proposed changes
 5. Submit a pull request
-6. Please add a clear description of the problem and solution
-7. Include any related issue number
-8. Please ensure the PR passes the automated checks
-   - [Codecov](https://codecov.io/gh/fernandopasik/react-children-utilities)
 
-## Styleguides
+Your pull request should:
 
-- [Prettier](https://prettier.io) will catch most styling issues that may exist in your code.
-- Git commit messages follow the
+- Include a clear description of the problem and solution
+- Reference the issue it closes, for example `Closes #123`
+- Add test cases for any new functionality, when possible
+- Pass the automated checks
+
+## Style guides
+
+- Commit messages and pull request titles follow the
   [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
-- JavaScript styles are checked with [eslint](https://eslint.org/) and follow the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript).
