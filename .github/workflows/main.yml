@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   install:
-    name: Install Dependencies
+    name: Install Dependencies and Warm Cache
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
