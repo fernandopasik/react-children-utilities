@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
 
@@ -30,6 +32,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Check Format
@@ -42,6 +46,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Lint
@@ -54,6 +60,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Check Typescript Types
@@ -66,6 +74,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Unit Tests
@@ -87,6 +97,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Build
@@ -104,6 +116,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Download Build Artifact
