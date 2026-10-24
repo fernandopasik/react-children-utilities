@@ -9,13 +9,6 @@ export default [
       format: 'esm',
       sourcemap: true,
     },
-    plugins: [
-      terser({
-        mangle: {
-          module: true,
-          properties: true,
-        },
-      }),
-    ],
+    plugins: [terser({ mangle: { module: true } })],
   },
 ];
