@@ -6,12 +6,15 @@ import { createNodeResolver, flatConfigs as importConfigs } from 'eslint-plugin-
 import jsxA11yX from 'eslint-plugin-jsx-a11y-x';
 import hooksPlugin from 'eslint-plugin-react-hooks';
 import { configs as ymlConfigs } from 'eslint-plugin-yml';
-import { defineConfig } from 'eslint/config';
+import { defineConfig, includeIgnoreFile } from 'eslint/config';
 import globals from 'globals';
+import { fileURLToPath } from 'node:url';
 import { configs as tsConfigs } from 'typescript-eslint';
 
+const gitignorePath = fileURLToPath(new URL('.gitignore', import.meta.url));
+
 export default defineConfig([
-  { ignores: ['coverage/', 'lib', 'react-children-utilities.*', '_site', '.jekyll-cache'] },
+  includeIgnoreFile(gitignorePath, { gitignoreResolution: true }),
   eslint.configs.all,
   tsConfigs.strictTypeChecked,
   tsConfigs.stylisticTypeChecked,
