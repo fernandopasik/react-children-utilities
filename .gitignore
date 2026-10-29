@@ -23,15 +23,15 @@ lerna-debug.log*
 pnpm-lock.yaml
 yarn.lock
 
-# test files
-/coverage
-
 # jekyll
 _site
 .jekyll-cache
 
 # Sass
 .sass-cache
+
+# test files
+/coverage
 
 # TypeScript cache
 *.tsbuildinfo
