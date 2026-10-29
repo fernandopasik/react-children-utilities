@@ -1,12 +1,14 @@
 # Contributing
 
-Please follow the [Code of Conduct](CODE_OF_CONDUCT.md) when taking part in this project. To report
-a security vulnerability, follow the [security policy](SECURITY.md) instead of opening an issue.
+Please follow the
+[Code of Conduct](https://github.com/fernandopasik/.github/blob/main/CODE_OF_CONDUCT.md) when taking
+part in this project. To report a security vulnerability, follow the
+[security policy](../../security/policy) instead of opening an issue.
 
 ## Reporting bugs or suggesting features
 
-Ensure the bug or feature has not been reported by [searching](https://github.com/fernandopasik/react-children-utilities/issues) first. If no similar
-issue is found please submit a [new issue](https://github.com/fernandopasik/react-children-utilities/issues/new/choose).
+Ensure the bug or feature has not been reported by [searching](../../issues) first. If no similar
+issue is found please submit a [new issue](../../issues/new/choose).
 
 ## Submitting changes
 
