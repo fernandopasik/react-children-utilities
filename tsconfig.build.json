@@ -4,7 +4,8 @@
     "noEmit": false,
     "outDir": ".",
     "rewriteRelativeImportExtensions": true,
-    "rootDir": "src"
+    "rootDir": "src",
+    "types": []
   },
   "exclude": ["**/*.flow", "**/*.test.*"],
   "include": ["src/**/*"]
