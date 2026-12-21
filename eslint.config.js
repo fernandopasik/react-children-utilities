@@ -24,7 +24,7 @@ export default defineConfig([
   importConfigs.typescript,
   {
     extends: [ymlConfigs.standard, ymlConfigs.prettier],
-    files: ['*.yaml', '*.yml'],
+    files: ['**/*.yaml', '**/*.yml'],
   },
   {
     files: ['**/*.{js,jsx,ts,tsx}'],
