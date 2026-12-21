@@ -1,9 +1,10 @@
 .husky/_
 .flowconfig
-/LICENSE
-/coverage
-/lib
-/react-children-utilities.*
+.jekyll-cache
 **/_layouts/compress.html
 _site
-.jekyll-cache
+/coverage
+
+# build and temp folders
+/lib
+/react-children-utilities.*
