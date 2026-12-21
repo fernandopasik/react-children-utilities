@@ -79,7 +79,14 @@ jobs:
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Unit Tests
-        run: npm run test:coverage -- --ci
+        run: npm run test:coverage
+      - name: Report Test Results
+        uses: dorny/test-reporter@v3
+        if: always()
+        with:
+          name: Unit Tests Results
+          path: coverage/unit-test-results.xml
+          reporter: java-junit
       - name: Upload Report to Codecov
         uses: codecov/codecov-action@v7
         if: always()
