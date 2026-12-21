@@ -1,4 +1,4 @@
 {
   "*": ["prettier --check", "eslint"],
-  "src/**/*.{js,ts}": ["npm test"]
+  "src/**/*.{js,ts}": ["sh -c 'node --test'"]
 }

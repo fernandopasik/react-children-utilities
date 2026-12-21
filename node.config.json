@@ -1,0 +1,8 @@
+{
+  "test": {
+    "experimental-test-coverage": true,
+    "experimental-test-module-mocks": true,
+    "test-reporter": ["spec", "lcov", "junit"],
+    "test-reporter-destination": ["stdout", "coverage/lcov.info", "coverage/unit-test-results.xml"]
+  }
+}

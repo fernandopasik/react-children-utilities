@@ -44,8 +44,8 @@
     "lint": "eslint",
     "prepare": "husky",
     "size": "size-limit",
-    "test": "node --test --import tsx src/**/*.test.*",
-    "test:coverage": "NODE_V8_COVERAGE=./coverage c8 -r lcov node --test --experimental-test-coverage --import tsx src/**/*.test.*",
+    "test": "node --test",
+    "test:coverage": "c8 -r html node --test --config-file",
     "update:normalize": "cp -rf node_modules/normalize.css/normalize.css docs/_sass/normalize.scss && prettier docs/_sass/normalize.scss --write",
     "verify": "npm run format:check && npm run lint && npm run check-types && npm run test:coverage && npm run build && npm run size",
     "preversion": "npm run verify"
