@@ -16,23 +16,23 @@ const gitignorePath = fileURLToPath(new URL('.gitignore', import.meta.url));
 export default defineConfig([
   includeIgnoreFile(gitignorePath, { gitignoreResolution: true }),
   eslint.configs.all,
-  tsConfigs.strictTypeChecked,
-  tsConfigs.stylisticTypeChecked,
-  eslintReact.configs['strict-typescript'],
-  jsxA11yX.configs.strict,
-  importConfigs.recommended,
-  importConfigs.typescript,
   {
     extends: [ymlConfigs.standard, ymlConfigs.prettier],
     files: ['**/*.yaml', '**/*.yml'],
   },
   {
+    extends: [
+      eslintReact.configs['strict-typescript'],
+      importConfigs.recommended,
+      importConfigs.typescript,
+      jsxA11yX.configs.strict,
+      tsConfigs.strictTypeChecked,
+      tsConfigs.stylisticTypeChecked,
+    ],
     files: ['**/*.{js,jsx,ts,tsx}'],
     languageOptions: {
-      ecmaVersion: 'latest',
       globals: { ...globals.browser },
-      parserOptions: { ecmaFeatures: { jsx: true }, project: 'tsconfig.json' },
-      sourceType: 'module',
+      parserOptions: { projectService: true },
     },
     plugins: {
       'react-hooks': hooksPlugin,
@@ -42,6 +42,8 @@ export default defineConfig([
       '@eslint-react/no-children-for-each': 'off',
       '@eslint-react/no-children-to-array': 'off',
       '@eslint-react/no-clone-element': 'off',
+      '@typescript-eslint/no-magic-numbers': ['error', { ignore: [-1, 0, 1, 2] }],
+      '@typescript-eslint/prefer-readonly-parameter-types': 'off',
       'init-declarations': 'off',
       'max-lines': ['error', { max: 130, skipBlankLines: true, skipComments: true }],
       'max-lines-per-function': ['error', { max: 24, skipBlankLines: true, skipComments: true }],
@@ -59,30 +61,19 @@ export default defineConfig([
     },
   },
   {
-    files: ['**/*.ts', '**/*.tsx'],
-    rules: {
-      '@typescript-eslint/no-magic-numbers': ['error', { ignore: [-1, 0, 1, 2] }],
-      '@typescript-eslint/prefer-readonly-parameter-types': 'off',
-    },
-  },
-  {
-    files: ['**/*.test.*'],
-    rules: { '@typescript-eslint/no-floating-promises': 'off' },
+    extends: [tsConfigs.disableTypeChecked],
+    files: ['**/*.js'],
   },
   {
     files: ['**/*.test.*', '*.config.@(js|ts)'],
     rules: {
+      '@typescript-eslint/no-floating-promises': 'off',
       '@typescript-eslint/no-magic-numbers': 'off',
-      '@typescript-eslint/no-unused-vars': 'off',
       'max-lines': 'off',
       'max-lines-per-function': 'off',
       'no-magic-numbers': 'off',
       'no-undefined': 'off',
     },
-  },
-  {
-    extends: [tsConfigs.disableTypeChecked],
-    files: ['*.config.js'],
   },
   prettier,
 ]);
