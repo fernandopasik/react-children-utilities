@@ -81,9 +81,11 @@ jobs:
       - name: Unit Tests
         run: npm run test:coverage -- --ci
       - name: Upload Report to Codecov
-        uses: codecov/codecov-action@v6
+        uses: codecov/codecov-action@v7
         if: always()
         with:
+          disable_search: true
+          files: coverage/lcov.info
           token: ${{ secrets.CODECOV_TOKEN }}
 
   build:
