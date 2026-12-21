@@ -28,6 +28,18 @@ describe('hasChildren', () => {
       assert.equal(hasChildren(element), true);
     });
 
+    it('with zero', () => {
+      const element = <div>{0}</div>;
+
+      assert.equal(hasChildren(element), true);
+    });
+
+    it('with bigint zero', () => {
+      const element = <div>{0n}</div>;
+
+      assert.equal(hasChildren(element), true);
+    });
+
     it('with true', () => {
       const element = <div>{true}</div>;
 
