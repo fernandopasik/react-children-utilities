@@ -4,7 +4,8 @@ layout: page
 
 # deepFind()
 
-Returns the first element in the children array (and its children) that satisfies the provided testing function.
+Returns the first element in the children array (and its children) that satisfies the provided
+testing function.
 
 ```typescript
 deepFind(
@@ -34,7 +35,8 @@ deepFind(
 
 ## Return Value
 
-A new children array with the elements and their children that get produced by the callback function.
+A new children array with the elements and their children that get produced by the callback
+function.
 
 ## Example
 

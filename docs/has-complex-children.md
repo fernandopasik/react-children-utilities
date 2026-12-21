@@ -19,7 +19,8 @@ hasComplexChildren(child: ReactNode): boolean
 
 ## Return Value
 
-A `boolean` which is `true` if the element has children that are React components, but `false` if it doesn't.
+A `boolean` which is `true` if the element has children that are React components, but `false` if it
+doesn't.
 
 ## Example
 

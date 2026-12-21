@@ -19,7 +19,8 @@ onlyValid(children: ReactNode | ReactNode[]): ReactNode[]
 
 ## Return Value
 
-A new children array with only valid React Elements. If there are no valid React Elements, an empty array will be returned.
+A new children array with only valid React Elements. If there are no valid React Elements, an empty
+array will be returned.
 
 ## Example
 

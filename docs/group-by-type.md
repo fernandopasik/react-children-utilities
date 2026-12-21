@@ -4,7 +4,8 @@ layout: page
 
 # groupByType()
 
-Returns an object with keys that map each tag name to an array of children of that type, and a key that maps the rest of children.
+Returns an object with keys that map each tag name to an array of children of that type, and a key
+that maps the rest of children.
 
 ```typescript
 groupByType(children: ReactNode | ReactNode[], types: (ComponentClass<any> | FunctionComponent | string)[], rest?: string): { [name: string]: ReactNode[] }
@@ -31,7 +32,8 @@ groupByType(children: ReactNode | ReactNode[], types: (ComponentClass<any> | Fun
 
 ## Return Value
 
-A new children array with the elements and their children that get produced by the callback function.
+A new children array with the elements and their children that get produced by the callback
+function.
 
 ## Example
 

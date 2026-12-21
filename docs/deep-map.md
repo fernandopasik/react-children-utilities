@@ -4,7 +4,8 @@ layout: page
 
 # deepMap()
 
-Creates a new children array with results of calling a provided function called recursively on every child (and its children) of the array.
+Creates a new children array with results of calling a provided function called recursively on every
+child (and its children) of the array.
 
 ```typescript
 deepMap(
@@ -34,7 +35,8 @@ deepMap(
 
 ## Return Value
 
-A new children array with the elements and their children that get produced by the callback function.
+A new children array with the elements and their children that get produced by the callback
+function.
 
 ## Example
 

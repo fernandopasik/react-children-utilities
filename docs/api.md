@@ -4,7 +4,8 @@ layout: default
 
 # API
 
-The library extends the existing React.Children utilities, so you can import it as a whole or each function individually.
+The library extends the existing React.Children utilities, so you can import it as a whole or each
+function individually.
 
 - [deepFilter(children, filterFn)]({{ site.github.url }}/deep-filter)
 - [deepFind(children, findFn)]({{ site.github.url }}/deep-find)

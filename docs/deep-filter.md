@@ -4,7 +4,8 @@ layout: page
 
 # deepFilter()
 
-Creates a new children array with all elements that pass the test implemented by the provided function called recursively on every child (and its children) of the array.
+Creates a new children array with all elements that pass the test implemented by the provided
+function called recursively on every child (and its children) of the array.
 
 ```typescript
 deepFilter(
@@ -34,7 +35,8 @@ deepFilter(
 
 ## Return Value
 
-A new children array with the elements and their children that pass the test. If no elements pass the test, an empty array will be returned.
+A new children array with the elements and their children that pass the test. If no elements pass
+the test, an empty array will be returned.
 
 ## Example
 

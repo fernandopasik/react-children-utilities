@@ -4,7 +4,8 @@ layout: page
 
 # filter()
 
-Creates a new children array with all elements that pass the test implemented by the provided function called on every child of the array.
+Creates a new children array with all elements that pass the test implemented by the provided
+function called on every child of the array.
 
 ```typescript
 filter(
@@ -34,7 +35,8 @@ filter(
 
 ## Return Value
 
-A new children array with the elements that pass the test. If no elements pass the test, an empty array will be returned.
+A new children array with the elements that pass the test. If no elements pass the test, an empty
+array will be returned.
 
 ## Example
 
