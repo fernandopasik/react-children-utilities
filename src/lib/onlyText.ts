@@ -6,7 +6,7 @@ export const childToString = (child?: ReactNode): string => {
     return '';
   }
 
-  if (JSON.stringify(child) === '{}') {
+  if (typeof child === 'object' && JSON.stringify(child) === '{}') {
     return '';
   }
 

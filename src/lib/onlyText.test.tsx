@@ -80,6 +80,40 @@ describe('onlyText', () => {
     assert.equal(textContent, '12');
   });
 
+  it('on zero child', async () => {
+    render(
+      <OnlyText>
+        <span>{0}</span>
+      </OnlyText>,
+    );
+
+    const { textContent } = await screen.findByTestId('only');
+    assert.equal(textContent, '0');
+  });
+
+  it('on nested zero child', async () => {
+    render(
+      <OnlyText>
+        Total: <b>{0}</b>
+      </OnlyText>,
+    );
+
+    const { textContent } = await screen.findByTestId('only');
+    assert.equal(textContent, 'Total: 0');
+  });
+
+  it('on bigint children', async () => {
+    render(
+      <OnlyText>
+        <span>n={10n}</span>
+        <span>{0n}</span>
+      </OnlyText>,
+    );
+
+    const { textContent } = await screen.findByTestId('only');
+    assert.equal(textContent, 'n=100');
+  });
+
   it('on true', async () => {
     render(<OnlyText>{true}</OnlyText>);
 
@@ -124,6 +158,10 @@ describe('onlyText', () => {
 
     it('number', () => {
       assert.equal(childToString(1), '1');
+    });
+
+    it('bigint', () => {
+      assert.equal(childToString(10n), '10');
     });
 
     it('boolean', () => {
