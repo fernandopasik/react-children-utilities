@@ -2,19 +2,17 @@
   "extends": "@tsconfig/strictest/tsconfig.json",
   "compilerOptions": {
     "allowImportingTsExtensions": true,
-    "declaration": true,
-    "declarationMap": true,
-    "inlineSources": true,
+    "erasableSyntaxOnly": true,
     "jsx": "react",
-    "lib": ["dom", "dom.iterable", "es2023"],
+    "lib": ["dom", "dom.iterable", "es2022"],
     "module": "ESNext",
     "moduleResolution": "bundler",
     "noEmit": true,
     "resolveJsonModule": true,
-    "sourceMap": true,
     "target": "es2022",
-    "types": ["node"]
+    "types": ["node"],
+    "verbatimModuleSyntax": true
   },
-  "exclude": ["*.config.js", "**/*.flow", "coverage", "lib", "react-children-utilities.*"],
-  "include": [".**/**/*", "**/*"]
+  "exclude": ["**/*.flow", "coverage", "lib", "react-children-utilities.*"],
+  "include": ["**/*"]
 }

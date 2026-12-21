@@ -1,10 +1,13 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
+    "declaration": true,
+    "inlineSources": true,
     "noEmit": false,
     "outDir": ".",
     "rewriteRelativeImportExtensions": true,
     "rootDir": "src",
+    "sourceMap": true,
     "types": []
   },
   "exclude": ["**/*.flow", "**/*.test.*"],
