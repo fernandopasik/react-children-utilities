@@ -109,7 +109,8 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: bundle
-          path: react-children-utilities.min.*
+          path: '*.min.js'
+          if-no-files-found: error
 
   size:
     name: Check Size
