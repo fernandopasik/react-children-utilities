@@ -10,7 +10,7 @@ import hasChildren from './hasChildren.ts';
 describe('deepForEach', () => {
   const DeepForEached: FC<PropsWithChildren> = ({ children }) => {
     const items: ReactNode[] = [];
-    deepForEach(children, (child: ReactNode, index) => {
+    deepForEach(children, (child, index) => {
       if (isValidElement(child) && child.type === 'b' && hasChildren(child)) {
         const item = child.props.children;
         items.push(
