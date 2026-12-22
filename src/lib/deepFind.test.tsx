@@ -3,14 +3,12 @@ import 'global-jsdom/register';
 import { cleanup, render, screen } from '@testing-library/react';
 import assert from 'node:assert';
 import { beforeEach, describe, it } from 'node:test';
-import React, { isValidElement, type FC, type PropsWithChildren, type ReactNode } from 'react';
+import React, { isValidElement, type FC, type PropsWithChildren } from 'react';
 import deepFind from './deepFind.ts';
 
 describe('deepFind', () => {
   const DeepFound: FC<PropsWithChildren> = ({ children }) => (
-    <div>
-      {deepFind(children, (child: ReactNode) => isValidElement(child) && child.type === 'i')}
-    </div>
+    <div>{deepFind(children, (child) => isValidElement(child) && child.type === 'i')}</div>
   );
 
   beforeEach(() => {
