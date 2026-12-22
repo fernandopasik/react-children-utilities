@@ -2,6 +2,7 @@
   "iniSpaceAroundEquals": true,
   "jsonRecursiveSort": true,
   "jsonSortOrder": "{\"extends\": null, \"/.*/\": \"lexical\"}",
+  "overrides": [{ "files": "LICENSE", "options": { "parser": "markdown" } }],
   "plugins": [
     "prettier-plugin-organize-imports",
     "prettier-plugin-ini",
