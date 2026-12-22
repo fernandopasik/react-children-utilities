@@ -3,13 +3,13 @@ import 'global-jsdom/register';
 import { cleanup, render, screen } from '@testing-library/react';
 import assert from 'node:assert';
 import { beforeEach, describe, it } from 'node:test';
-import React, { isValidElement, type FC, type PropsWithChildren, type ReactNode } from 'react';
+import React, { isValidElement, type FC, type PropsWithChildren } from 'react';
 import filter from './filter.ts';
 
 describe('filter', () => {
   const Filtered: FC<PropsWithChildren> = ({ children }) => (
     <div data-testid="filtered">
-      {filter(children, (item: ReactNode) => isValidElement(item) && item.type === 'span')}
+      {filter(children, (item) => isValidElement(item) && item.type === 'span')}
     </div>
   );
 
