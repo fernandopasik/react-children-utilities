@@ -3,20 +3,14 @@ import 'global-jsdom/register';
 import { cleanup, render, screen } from '@testing-library/react';
 import assert from 'node:assert';
 import { beforeEach, describe, it } from 'node:test';
-import React, {
-  cloneElement,
-  isValidElement,
-  type FC,
-  type PropsWithChildren,
-  type ReactNode,
-} from 'react';
+import React, { cloneElement, isValidElement, type FC, type PropsWithChildren } from 'react';
 import deepMap from './deepMap.ts';
 
 const DeepMapped: FC<PropsWithChildren> = ({ children }) => (
   <div data-testid="deepmapped">
     {
       //
-      deepMap(children, (child: ReactNode) => {
+      deepMap(children, (child) => {
         if (isValidElement<{ 'data-testid': string }>(child) && child.type === 'b') {
           return cloneElement(child, {
             ...child.props,

@@ -5,7 +5,7 @@ const deepMap = (
   children: ReactNode | ReactNode[],
   deepMapFn: (child: ReactNode, index?: number, children?: ReactNode[]) => ReactNode,
 ): ReactNode[] =>
-  Children.toArray(children).map((child: ReactNode, index: number, mapChildren: ReactNode[]) => {
+  Children.toArray(children).map((child: ReactNode, index, mapChildren: ReactNode[]) => {
     if (isValidElement(child) && hasComplexChildren(child)) {
       // Clone the child that has children and map them too
       return deepMapFn(
