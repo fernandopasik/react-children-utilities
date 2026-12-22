@@ -51,7 +51,14 @@ jobs:
       - name: Setup Node
         uses: fernandopasik/actions/setup-node@main
       - name: Lint
-        run: npm run lint
+        run: npm run lint -- --format junit -o lint-results.xml
+      - name: Report Lint Results
+        uses: dorny/test-reporter@v3
+        if: always()
+        with:
+          name: Lint Results
+          path: lint-results.xml
+          reporter: java-junit
 
   check-types:
     name: Check Typescript Types
