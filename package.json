@@ -70,6 +70,7 @@
     "del-cli": "^8.0.1",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
+    "eslint-formatter-junit": "^9.0.1",
     "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-import-x": "^4.20.4",
     "eslint-plugin-jsx-a11y-x": "^0.2.1",
