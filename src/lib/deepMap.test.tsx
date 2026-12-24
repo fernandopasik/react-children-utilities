@@ -12,6 +12,9 @@ import React, {
 } from 'react';
 import deepMap from './deepMap.ts';
 
+const textUppercaser = (child: ReactNode): ReactNode =>
+  typeof child === 'string' ? child.toUpperCase() : child;
+
 const DeepMapped: FC<PropsWithChildren> = ({ children }) => (
   <div data-testid="deepmapped">
     {
@@ -70,5 +73,23 @@ describe('deepMap', () => {
 
     const { textContent } = await screen.findByTestId('deepmapped');
     assert.equal(textContent, '');
+  });
+
+  it('text only children of an element', () => {
+    render(
+      <div data-testid="text">
+        {deepMap(
+          <>
+            <p>
+              text one<span>text two</span>
+            </p>
+            <p>text three</p>
+          </>,
+          textUppercaser,
+        )}
+      </div>,
+    );
+
+    assert.equal(screen.getByTestId('text').textContent, 'TEXT ONETEXT TWOTEXT THREE');
   });
 });

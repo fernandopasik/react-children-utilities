@@ -5,7 +5,8 @@ layout: page
 # deepMap()
 
 Creates a new children array with results of calling a provided function called recursively on every
-child (and its children) of the array.
+child (and its children) of the array, including text and other primitive children nested inside
+elements.
 
 ```typescript
 deepMap(
